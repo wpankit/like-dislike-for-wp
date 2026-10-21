@@ -6,8 +6,8 @@
  * Version:           3.0.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
- * Author:            WPAnkit
- * Author URI:        https://wpankit.com/
+ * Author:            ApplyFilters
+ * Author URI:        https://applyfilters.com/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       like-dislike-for-wp

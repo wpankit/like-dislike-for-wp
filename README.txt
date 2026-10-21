@@ -1,6 +1,6 @@
 === Like Dislike – Like Buttons, Helpful Votes & Most Liked Posts ===
-Contributors: ankitmaru
-Donate link: https://wpankit.com/
+Contributors: applyfilters, ankitmaru
+Donate link: https://applyfilters.com/
 Tags: like button, like, dislike, voting, feedback
 Requires at least: 6.0
 Tested up to: 7.1
