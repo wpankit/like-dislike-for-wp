@@ -3,8 +3,8 @@ Contributors: ankitmaru
 Donate link: https://wpankit.com/
 Tags: like button, like, dislike, voting, feedback
 Requires at least: 6.0
-Tested up to: 7.1
-Stable tag: 3.0.0
+Tested up to: 7.2
+Stable tag: 3.0.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -143,6 +143,11 @@ Votes and settings are kept, in case you install it again. To remove everything,
 8. The Most Liked Posts block.
 
 == Changelog ==
+
+= 3.0.1 - 2026-12-10 =
+
+* Changed: tested with WordPress 7.2.
+* Changed: the Like Dislike Buttons and Most Liked Posts blocks use the current block API (version 3), so the post editor keeps showing your post in its own frame when they are added.
 
 = 3.0.0 - 2026-09-25 =
 

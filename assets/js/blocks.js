@@ -26,7 +26,7 @@
 	);
 
 	registerBlockType( 'like-dislike-for-wp/buttons', {
-		apiVersion: 2,
+		apiVersion: 3,
 		title: __( 'Like Dislike Buttons', 'like-dislike-for-wp' ),
 		description: __( 'Like and dislike buttons for this post, styled in Like Dislike → Settings.', 'like-dislike-for-wp' ),
 		category: 'widgets',
@@ -38,7 +38,7 @@
 	} );
 
 	registerBlockType( 'like-dislike-for-wp/most-liked', {
-		apiVersion: 2,
+		apiVersion: 3,
 		title: __( 'Most Liked Posts', 'like-dislike-for-wp' ),
 		description: __( 'A list of the posts with the most likes.', 'like-dislike-for-wp' ),
 		category: 'widgets',
