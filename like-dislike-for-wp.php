@@ -3,7 +3,7 @@
  * Plugin Name:       Like Dislike – Like Buttons, Helpful Votes & Most Liked Posts
  * Plugin URI:        https://wordpress.org/plugins/like-dislike-for-wp/
  * Description:       Like and dislike buttons with live counts for posts, pages, products and comments, plus a "Was this helpful?" mode, most liked posts and stats.
- * Version:           3.0.0
+ * Version:           3.0.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            WPAnkit
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LDFW_VERSION', '3.0.0' );
+define( 'LDFW_VERSION', '3.0.1' );
 define( 'LDFW_FILE', __FILE__ );
 define( 'LDFW_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LDFW_URL', plugin_dir_url( __FILE__ ) );
